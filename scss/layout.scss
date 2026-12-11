@@ -16,6 +16,7 @@ body {
       span {
         background-color: #000;
         &:nth-child(1) {
+          top: 29px;
           transform: rotate(45deg);
           transition-duration: 0.25s;
         }
@@ -25,6 +26,7 @@ body {
           opacity: 0;
         }
         &:nth-child(3) {
+          top: 29px;
           transform: rotate(-45deg);
           transition-duration: 0.25s;
         }
@@ -51,17 +53,21 @@ body {
     z-index: 2;
     width: 60px;
     height: 100%;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    gap: 5px;
     span {
+      position: absolute;
+      left: 18px;
+      top: 29px;
       display: block;
-      width: 25px;
+      width: 24px;
       height: 2px;
       background-color: #fff;
       transition: all 0.5s ease;
+      &:nth-child(1) {
+        top: 22px;
+      }
+      &:nth-child(3) {
+        top: 36px;
+      }
     }
   }
   .gnb {
