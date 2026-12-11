@@ -86,10 +86,18 @@ body {
     }
     .depth02 {
       background-color: #eee;
-      padding: 15px 0;
-      display: none;
+      padding: 0;
+      height: 0;
+      overflow: hidden;
+      transition: all 0.25s ease;
+      li:first-child {
+        padding-top: 15px;
+      }
+      li:last-child {
+        padding-bottom: 15px;
+      }
       &.active {
-        display: block;
+        //padding: 15px 0;
       }
       a {
         display: block;

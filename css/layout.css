@@ -85,11 +85,16 @@ body {
 }
 .header .gnb .depth02 {
   background-color: #eee;
-  padding: 15px 0;
-  display: none;
+  padding: 0;
+  height: 0;
+  overflow: hidden;
+  transition: all 0.25s ease;
 }
-.header .gnb .depth02.active {
-  display: block;
+.header .gnb .depth02 li:first-child {
+  padding-top: 15px;
+}
+.header .gnb .depth02 li:last-child {
+  padding-bottom: 15px;
 }
 .header .gnb .depth02 a {
   display: block;
