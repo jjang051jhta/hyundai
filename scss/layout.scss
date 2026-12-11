@@ -1,0 +1,85 @@
+body {
+  font-family: "Pretendard", sans-serif;
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  height: 60px;
+  position: fixed;
+  width: 100%;
+  z-index: 99;
+  &.active {
+    .gnb {
+      left: 0;
+    }
+    .btn-all {
+      span {
+        background-color: #000;
+      }
+    }
+  }
+  .logo {
+    padding: 0 20px;
+    position: relative;
+    z-index: 2;
+    a {
+      display: flex;
+      height: 100%;
+      aspect-ratio: 1 / 1;
+      justify-content: center;
+      align-items: center;
+      img {
+        height: 80%;
+      }
+    }
+  }
+  .btn-all {
+    position: relative;
+    z-index: 2;
+    width: 60px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    span {
+      display: block;
+      width: 25px;
+      height: 2px;
+      background-color: #fff;
+      transition: all 0.5s ease;
+    }
+  }
+  .gnb {
+    position: absolute;
+    transition: all 0.5s ease;
+    height: 100vh;
+    width: 100%;
+    background-color: #fff;
+    padding-top: 60px;
+    left: 100%;
+    .depth01 {
+      display: block;
+      padding: 15px;
+      border-bottom: 1px solid #ccc;
+      font-weight: 700;
+    }
+    .depth02 {
+      background-color: #eee;
+      padding: 15px 0;
+      display: none;
+      a {
+        display: block;
+        padding: 10px 0 10px 30px;
+        font-size: 14px;
+      }
+    }
+  }
+}
+.main-visual {
+  video {
+    height: 100vh;
+    object-fit: cover;
+  }
+}
