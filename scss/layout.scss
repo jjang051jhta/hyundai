@@ -88,6 +88,9 @@ body {
       background-color: #eee;
       padding: 15px 0;
       display: none;
+      &.active {
+        display: block;
+      }
       a {
         display: block;
         padding: 10px 0 10px 30px;

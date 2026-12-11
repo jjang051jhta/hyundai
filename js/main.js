@@ -46,6 +46,10 @@ depth01List.forEach((item) => {
     e.preventDefault();
     //alert("이벤트를 캐취해서 경고창을 띄웁니다.");
     const depth02 = item.closest("li").querySelector(".depth02");
-    depth02.style.display = "block";
+    depth02List.forEach((item02) => {
+      item02.classList.remove("active");
+    });
+    depth02.classList.toggle("active");
+    //depth02.style.display = "block";
   });
 });

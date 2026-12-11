@@ -88,6 +88,9 @@ body {
   padding: 15px 0;
   display: none;
 }
+.header .gnb .depth02.active {
+  display: block;
+}
 .header .gnb .depth02 a {
   display: block;
   padding: 10px 0 10px 30px;
