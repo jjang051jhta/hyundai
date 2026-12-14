@@ -104,6 +104,7 @@ body {
 
 .main-visual {
   position: relative;
+  overflow: hidden;
 }
 .main-visual .slogan {
   position: absolute;
@@ -187,6 +188,7 @@ body {
   animation-delay: 1.75s;
 }
 .main-visual video {
+  height: 100dvh;
   height: 100vh;
   -o-object-fit: cover;
      object-fit: cover;
