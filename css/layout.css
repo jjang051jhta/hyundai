@@ -207,7 +207,7 @@ body {
 }
 .banner .eng {
   font-weight: 700;
-  color: #f00;
+  color: #e60044;
   text-transform: uppercase;
   font-size: 14px;
 }
@@ -238,6 +238,41 @@ body {
 }
 .banner.banner03 .title {
   color: #fff;
+}
+
+.brand {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.brand .eng {
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #e60044;
+  font-size: 14px;
+}
+.brand .title {
+  font-size: 20px;
+  color: #999;
+}
+.brand .title .main {
+  font-size: clamp(32px, 5vw, 64px);
+  font-weight: 700;
+  color: #000;
+}
+.brand .desc {
+  margin-top: 20px;
+  font-size: 20px;
+}
+.brand .desc p {
+  margin-bottom: 20px;
+}
+.brand .desc p strong {
+  font-weight: 700;
+}
+.brand .desc p:last-child {
+  margin-bottom: 0;
 }
 
 @keyframes scroll-animation {
