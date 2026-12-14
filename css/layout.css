@@ -105,8 +105,7 @@ body {
 .main-visual {
   position: relative;
   overflow: hidden;
-  height: 100dvh;
-  height: 100vh;
+  height: 100svh;
 }
 .main-visual .slogan {
   position: absolute;
