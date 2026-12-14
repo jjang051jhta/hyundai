@@ -192,6 +192,51 @@ body {
      object-fit: cover;
 }
 
+.banner {
+  width: 100%;
+  aspect-ratio: 2/1;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 20px;
+  position: relative;
+  background-size: cover;
+}
+.banner .eng {
+  font-weight: 700;
+  color: #f00;
+  text-transform: uppercase;
+  font-size: 14px;
+}
+.banner .title {
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+.banner a {
+  margin-top: auto;
+  display: flex;
+  background-color: #fff;
+  align-self: flex-start;
+  padding: 5px;
+}
+.banner.banner01 {
+  background-image: url("../images/main/main_smart_banner_bg1_m.jpg");
+}
+.banner.banner02 {
+  background-image: url("../images/main/main_smart_banner_bg2_m.jpg");
+}
+.banner.banner02 a {
+  background-color: #000;
+  color: #fff;
+}
+.banner.banner03 {
+  background-image: url("../images/main/main_smart_banner_bg3_m.jpg");
+}
+.banner.banner03 .title {
+  color: #fff;
+}
+
 @keyframes scroll-animation {
   0% {
     opacity: 0;
