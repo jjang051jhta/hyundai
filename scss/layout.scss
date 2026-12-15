@@ -368,7 +368,8 @@ body {
     }
   }
 }
-.about {
+.about,
+.video {
   padding: 20px;
   background-image: url("../images/main/main_invest_bg_m.jpg");
   background-repeat: no-repeat;
@@ -426,6 +427,46 @@ body {
           text-transform: uppercase;
           font-weight: 700;
           color: #fff;
+        }
+      }
+    }
+  }
+}
+.video {
+  background-image: none;
+  .txt-box {
+    color: #000;
+  }
+  .more {
+    color: #fff;
+  }
+  .video-box {
+    margin-top: 80px;
+  }
+}
+.footer {
+  .menu-box {
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid #ccc;
+    border-bottom: 1px solid #ccc;
+    font-size: 14px;
+    .quick-menu {
+      font-weight: 500;
+      li:first-child {
+        color: $main-color;
+      }
+    }
+  }
+  .info-box {
+    padding: 20px;
+    font-size: 14px;
+    dl {
+      div {
+        display: flex;
+        dt {
+          width: 100px;
         }
       }
     }

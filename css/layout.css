@@ -355,54 +355,64 @@ body {
   font-size: 14px;
 }
 
-.about {
+.about,
+.video {
   padding: 20px;
   background-image: url("../images/main/main_invest_bg_m.jpg");
   background-repeat: no-repeat;
   background-size: cover;
 }
-.about .txt-box {
+.about .txt-box,
+.video .txt-box {
   display: flex;
   flex-direction: column;
   gap: 10px;
   color: #fff;
 }
-.about .txt-box .eng {
+.about .txt-box .eng,
+.video .txt-box .eng {
   font-weight: 700;
   text-transform: uppercase;
   color: #e60044;
   font-size: 14px;
 }
-.about .txt-box .title {
+.about .txt-box .title,
+.video .txt-box .title {
   font-size: clamp(32px, 5vw, 64px);
   font-weight: 700;
 }
-.about .txt-box .desc {
+.about .txt-box .desc,
+.video .txt-box .desc {
   opacity: 0.5;
 }
-.about .txt-box .more {
+.about .txt-box .more,
+.video .txt-box .more {
   background-color: #e60044;
   padding: 10px;
   display: inline-flex;
   align-self: flex-start;
   margin-top: 20px;
 }
-.about .icon-box {
+.about .icon-box,
+.video .icon-box {
   display: flex;
   gap: 10px;
   margin-top: 80px;
 }
-.about .icon-box li {
+.about .icon-box li,
+.video .icon-box li {
   background-color: rgba(255, 255, 255, 0.5);
   border-radius: 10px;
   width: 33.33%;
   aspect-ratio: 1/1;
   transition: all 0.5s ease-out;
 }
-.about .icon-box li:hover {
+.about .icon-box li:hover,
+.video .icon-box li:hover {
   background-color: #e60044;
 }
-.about .icon-box li a {
+.about .icon-box li a,
+.video .icon-box li a {
   height: 100%;
   display: flex;
   flex-direction: column;
@@ -410,13 +420,53 @@ body {
   justify-content: center;
   gap: 15px;
 }
-.about .icon-box li a img {
+.about .icon-box li a img,
+.video .icon-box li a img {
   width: 30%;
 }
-.about .icon-box li a span {
+.about .icon-box li a span,
+.video .icon-box li a span {
   text-transform: uppercase;
   font-weight: 700;
   color: #fff;
+}
+
+.video {
+  background-image: none;
+}
+.video .txt-box {
+  color: #000;
+}
+.video .more {
+  color: #fff;
+}
+.video .video-box {
+  margin-top: 80px;
+}
+
+.footer .menu-box {
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px solid #ccc;
+  border-bottom: 1px solid #ccc;
+  font-size: 14px;
+}
+.footer .menu-box .quick-menu {
+  font-weight: 500;
+}
+.footer .menu-box .quick-menu li:first-child {
+  color: #e60044;
+}
+.footer .info-box {
+  padding: 20px;
+  font-size: 14px;
+}
+.footer .info-box dl div {
+  display: flex;
+}
+.footer .info-box dl div dt {
+  width: 100px;
 }
 
 @keyframes scroll-animation {
