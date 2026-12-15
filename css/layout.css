@@ -443,6 +443,11 @@ body {
 .video .video-box {
   margin-top: 80px;
 }
+.video .video-box iframe {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16/9;
+}
 
 .footer .menu-box {
   padding: 20px;
