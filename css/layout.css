@@ -274,6 +274,86 @@ body {
 .brand .desc p:last-child {
   margin-bottom: 0;
 }
+.brand .list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.brand .list li.story a {
+  background-color: #e60044;
+  background-image: url("../images/main/brand_logo_h.png");
+  background-repeat: no-repeat;
+  background-position: right 20px top 0%;
+  background-size: 80px;
+}
+.brand .list li.value a {
+  background-color: #000;
+  background-image: url("../images/main/brand_logo_t.png");
+  background-repeat: no-repeat;
+  background-position: right 20px top 0%;
+  background-size: 80px;
+}
+.brand .list li.mark a {
+  background-image: url("../images/main/brand_smart_life_bg_m.jpg");
+  background-repeat: no-repeat;
+  background-position: right 20px top 0%;
+  background-size: cover;
+}
+.brand .list li a {
+  display: flex;
+  align-items: center;
+  color: #fff;
+  font-size: 18px;
+  font-weight: 700;
+  text-transform: uppercase;
+  padding: 20px;
+  aspect-ratio: 4/1;
+}
+
+.media {
+  overflow: hidden;
+}
+.media .slider li {
+  width: 60%;
+}
+.media .slider a {
+  display: flex;
+  aspect-ratio: 1/1;
+  position: relative;
+}
+.media .slider a:after {
+  content: "";
+  display: block;
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+}
+.media .slider a img {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+.media .slider a .txt-box {
+  z-index: 2;
+  position: absolute;
+  color: #fff;
+  left: 30px;
+  bottom: 30px;
+}
+.media .slider a .txt-box .category {
+  font-size: 14px;
+}
+.media .slider a .txt-box .title {
+  font-size: 20px;
+  font-weight: 500;
+}
+.media .slider a .txt-box .date {
+  font-size: 14px;
+}
 
 @keyframes scroll-animation {
   0% {

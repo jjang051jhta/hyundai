@@ -13,9 +13,11 @@
     />
     <link
       rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=menu,exclamation,keyboard_arrow_down,add"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=menu,exclamation,keyboard_arrow_down,add,more_horiz"
     />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
     <link rel="stylesheet" href="../css/layout.css" />
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
     <script src="../js/main.js" defer></script>
   </head>
   <body>
@@ -150,6 +152,89 @@
           <strong>새로운 가능성을 연결</strong>해 갑니다.
         </p>
       </div>
+      <ul class="list">
+        <!-- 높이는 넓이의 1/3로 잡아서 처리 -->
+        <li class="story">
+          <a href=""><span>brand story</span></a>
+        </li>
+        <li class="value">
+          <a href=""><span>brand core value</span></a>
+        </li>
+        <li class="mark">
+          <a href=""><span>brand mark</span></a>
+        </li>
+      </ul>
+    </section>
+    <section class="section03 media">
+      <div class="slider">
+        <ul class="swiper-wrapper">
+          <li class="swiper-slide">
+            <a href="">
+              <div class="txt-box">
+                <span class="category">언론보도</span>
+                <p class="title">현대에이치티㈜, 베트남 전략 파트너십 구축…스마트홈·스마트빌딩 사업 확대</p>
+                <span class="date">2026.12.13</span>
+              </div>
+              <img src="../images/main/media01.jpg" alt="" />
+            </a>
+          </li>
+          <li class="swiper-slide">
+            <a href="">
+              <div class="txt-box">
+                <span class="category">언론보도</span>
+                <p class="title">현대에이치티㈜, 베트남 전략 파트너십 구축…스마트홈·스마트빌딩 사업 확대</p>
+                <span class="date">2026.12.13</span>
+              </div>
+              <img src="../images/main/media02.png" alt="" />
+            </a>
+          </li>
+          <li class="swiper-slide">
+            <a href="">
+              <div class="txt-box">
+                <span class="category">언론보도</span>
+                <p class="title">현대에이치티㈜, 베트남 전략 파트너십 구축…스마트홈·스마트빌딩 사업 확대</p>
+                <span class="date">2026.12.13</span>
+              </div>
+              <img src="../images/main/media03.jpg" alt="" />
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+    <section class="section04 about">
+      <!-- p와 span은 글자 단위 묶음 span 
+            문장의 단위는 p로 쓴다.       -->
+      <div class="txt-box">
+        <span class="eng">About HYUNDAI HT</span>
+        <p class="title">당신과 함께 성장하는 기업.</p>
+        <p class="desc">
+          우리의 삶을 더욱 더 행복하게 만드는 것, <br />
+          현대HT가 존재하는 이유입니다
+        </p>
+        <a href="">
+          <span class="material-symbols-outlined"> more_horiz </span>
+        </a>
+      </div>
+      <ul class="icon-box">
+        <li>
+          <a href="">
+            <img src="../images/main/main_company_intro_icon01.png" alt="" />
+            <span>mission</span>
+          </a>
+        </li>
+        <li>
+          <a href="">
+            <img src="../images/main/main_company_intro_icon02.png" alt="" />
+            <span>vision</span>
+          </a>
+        </li>
+        <li>
+          <a href="">
+            <img src="../images/main/main_company_intro_icon03.png" alt="" />
+            <span>core value</span>
+          </a>
+        </li>
+      </ul>
     </section>
   </body>
 </html>
